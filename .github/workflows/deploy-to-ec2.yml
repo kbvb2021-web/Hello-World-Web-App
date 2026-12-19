@@ -3,7 +3,7 @@ on:
   push:
     branches: [ main ]
 
-jobs: latha
+jobs:
   build:
     runs-on: ubuntu-latest
     steps:
