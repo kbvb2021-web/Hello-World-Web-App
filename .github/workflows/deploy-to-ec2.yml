@@ -4,7 +4,7 @@ on:
     branches: [ main ]
 
 jobs:
-  build:
+  build: Latha My Darling
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
